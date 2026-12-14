@@ -11,3 +11,9 @@ It is not stored in this repository because of its size. To re-create it (from t
 6. `python scripts/coverage.py` – prints which banks, forms and years the corpus covers.
 
 Sources, legal basis, preprocessing and known gaps (e.g. the missing Citigroup Q2 2024 release) are described in `report/DATASHEET.md`.
+
+
+Dataset Links :
+Bank of America : https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000070858-25-000139/0000070858-25-000139.pdf
+Citi Group : https://www.citigroup.com/rcs/citigpa/storage/public/c-baseI-III-adv-approach-12-31-2024-forum.pdf
+JP Morgan : https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/financial-highlights-2024.pdf
