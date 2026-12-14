@@ -1,7 +1,6 @@
 # FinVestigator: Intelligent Multi-Document Investigation System (Financial Intelligence)
 
 
-
 FinVestigator investigates SEC filings from the five largest US banks (JPMorgan Chase, Bank of America, Citigroup,
 Wells Fargo, Goldman Sachs). It connects evidence across 10-K filings (including Exhibit 13 annual reports), earnings
 releases, XBRL financial data and PDF reports (annual report, Pillar 3 disclosures, financial highlights). It understands banking concepts
@@ -18,7 +17,7 @@ Measured on a CPU-only laptop (Intel Core i5-12450H, 16 GB RAM) with 61 manually
 | System | Answer accuracy | Multi-step accuracy | Confident wrong answers | Median time |
 |---|---|---|---|---|
 | BM25 RAG baseline | 0.46 | 0.11 | 25% | 20 ms |
-| Dense RAG baseline | 0.33 | – | 47% | 19 ms |
+| Dense RAG baseline | 0.33 | 0.11 | 47% | 19 ms |
 | **FinVestigator (full system)** | **0.84** | **1.00** | **16%** | **148 ms** |
 
 - Corpus: 114 documents, 18,657 chunks, 9,427 structured claims, 10,451 XBRL facts.
