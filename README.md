@@ -132,7 +132,7 @@ flowchart TB
 
     subgraph OUT["Output"]
         direction LR
-        L["Optional LLM narrative<br/>Qwen 2.5 0.5B / 1.5B via Ollama<br/>off by default, rephrases only"] -.-> DASH["<b>Streamlit dashboard</b><br/>answer, reasoning, evidence,<br/>sources, self-check"]
+        L["LLM narrative<br/>Qwen 2.5 0.5B / 1.5B via Ollama<br/>off by default, rephrases only"] -.-> DASH["<b>Streamlit dashboard</b><br/>answer, reasoning, evidence,<br/>sources, self-check"]
     end
 
     SRC --> ING
