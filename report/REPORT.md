@@ -49,7 +49,7 @@ Structured	0.70	0.37	0.21	0.34
 Dense	0.47	0.35	0.27	0.31
 Graph	0.16	0.15	0.12	0.12
 
-[fill: the per-intent results from summary.md]
+
 
 ## 6. Transformer components (C)
 Task	Model	Baselines	Result
