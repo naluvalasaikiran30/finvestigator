@@ -1,0 +1,593 @@
+{
+  "keyword_rules": {
+    "val": {
+      "accuracy": 0.7407407407407407,
+      "macro_f1": 0.7412576249173557,
+      "latency_ms_per_query": 0.11,
+      "n": 162,
+      "report": {
+        "comparative": {
+          "precision": 1.0,
+          "recall": 0.34615384615384615,
+          "f1-score": 0.5142857142857142,
+          "support": 26.0
+        },
+        "contradiction": {
+          "precision": 0.9642857142857143,
+          "recall": 0.9642857142857143,
+          "f1-score": 0.9642857142857143,
+          "support": 28.0
+        },
+        "exact_lookup": {
+          "precision": 0.47368421052631576,
+          "recall": 0.8709677419354839,
+          "f1-score": 0.6136363636363636,
+          "support": 31.0
+        },
+        "relational": {
+          "precision": 0.8571428571428571,
+          "recall": 0.8181818181818182,
+          "f1-score": 0.8372093023255814,
+          "support": 22.0
+        },
+        "semantic": {
+          "precision": 0.7666666666666667,
+          "recall": 0.8518518518518519,
+          "f1-score": 0.8070175438596491,
+          "support": 27.0
+        },
+        "temporal": {
+          "precision": 0.9411764705882353,
+          "recall": 0.5714285714285714,
+          "f1-score": 0.7111111111111111,
+          "support": 28.0
+        },
+        "accuracy": 0.7407407407407407,
+        "macro avg": {
+          "precision": 0.833825986534965,
+          "recall": 0.737144923972881,
+          "f1-score": 0.7412576249173557,
+          "support": 162.0
+        },
+        "weighted avg": {
+          "precision": 0.8246561392588224,
+          "recall": 0.7407407407407407,
+          "f1-score": 0.7377366993249399,
+          "support": 162.0
+        }
+      },
+      "errors": [
+        {
+          "text": "Which regulators supervise Truist?",
+          "gold": "relational",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "What does Bank of America's 10-K say about \"commercial real estate exposure\"?",
+          "gold": "exact_lookup",
+          "pred": "semantic"
+        },
+        {
+          "text": "JPMorgan Chase or HSBC: who had more noninterest expense in 2025?",
+          "gold": "comparative",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "By how much did Wells Fargo's CET1 ratio increase in FY2025?",
+          "gold": "temporal",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "Has U.S. Bancorp's investment banking fees declined since 2023?",
+          "gold": "temporal",
+          "pred": "semantic"
+        },
+        {
+          "text": "did hsbc's return on equity exceed u.s. bancorp's in 2021?",
+          "gold": "comparative",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "Which company had higher diluted EPS in fiscal 2025, Citigroup or PNC?",
+          "gold": "comparative",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "Why might consent orders hurt Charles Schwab's business?",
+          "gold": "semantic",
+          "pred": "relational"
+        },
+        {
+          "text": "How has Charles Schwab's total deposits evolved over the last three years?",
+          "gold": "temporal",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "How do large banks discuss consent orders in their filings?",
+          "gold": "semantic",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "Why do two documents show different diluted EPS for Capital One in 2023?",
+          "gold": "contradiction",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "What does Citi's 10-K say about \"regulatory capital requirements\"?",
+          "gold": "exact_lookup",
+          "pred": "relational"
+        },
+        {
+          "text": "what is pnc's principal bank subsidiary?",
+          "gold": "relational",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "How does Truist's allowance for credit losses compare to Charles Schwab's?",
+          "gold": "comparative",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "Which of Morgan Stanley and Truist grew total deposits faster between 2017 and 2020?",
+          "gold": "comparative",
+          "pred": "temporal"
+        },
+        {
+          "text": "What does the company say about regulatory capital requirements?",
+          "gold": "semantic",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "Capital One vs Morgan Stanley diluted EPS FY2026",
+          "gold": "comparative",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "Compare the ROTCE of Barclays, Bank of America and Morgan Stanley in 2022",
+          "gold": "comparative",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "difference between HSBC and Citigroup noninterest expense in 2021",
+          "gold": "comparative",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "difference between jpmorgan chase and citigroup diluted eps in 2022",
+          "gold": "comparative",
+          "pred": "contradiction"
+        },
+        {
+          "text": "Which company had higher provision for credit losses in fiscal 2023, Citigroup or Truist?",
+          "gold": "comparative",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "latest total assets for PNC",
+          "gold": "temporal",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "What does Goldman Sachs consider its competitive advantages?",
+          "gold": "semantic",
+          "pred": "relational"
+        },
+        {
+          "text": "What was the year-over-year change in Capital One's investment banking fees in 2025?",
+          "gold": "temporal",
+          "pred": "semantic"
+        },
+        {
+          "text": "PNC vs HSBC noninterest income FY2025",
+          "gold": "comparative",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "Find the term \"operational risk\" in Goldman Sachs's annual report",
+          "gold": "exact_lookup",
+          "pred": "semantic"
+        },
+        {
+          "text": "By how much did Barclays's total net revenue increase in FY2025?",
+          "gold": "temporal",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "difference between JPMorgan and HSBC trading revenue in 2020",
+          "gold": "comparative",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "pnc or bank of america: who had more trading revenue in 2021?",
+          "gold": "comparative",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "latest return on equity for Barclays",
+          "gold": "temporal",
+          "pred": "exact_lookup"
+        }
+      ]
+    },
+    "eval_queries": {
+      "accuracy": 0.9344262295081968,
+      "macro_f1": 0.9114900066306716,
+      "latency_ms_per_query": 0.12,
+      "n": 61,
+      "report": {
+        "comparative": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 9.0
+        },
+        "contradiction": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "exact_lookup": {
+          "precision": 0.9166666666666666,
+          "recall": 1.0,
+          "f1-score": 0.9565217391304348,
+          "support": 22.0
+        },
+        "relational": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1-score": 0.8888888888888888,
+          "support": 8.0
+        },
+        "semantic": {
+          "precision": 1.0,
+          "recall": 0.7,
+          "f1-score": 0.8235294117647058,
+          "support": 10.0
+        },
+        "temporal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 9.0
+        },
+        "accuracy": 0.9344262295081968,
+        "macro avg": {
+          "precision": 0.9527777777777778,
+          "recall": 0.8944444444444444,
+          "f1-score": 0.9114900066306716,
+          "support": 61.0
+        },
+        "weighted avg": {
+          "precision": 0.9437158469945355,
+          "recall": 0.9344262295081968,
+          "f1-score": 0.9309816965512744,
+          "support": 61.0
+        }
+      },
+      "errors": [
+        {
+          "text": "What does Citigroup say about its consent orders with regulators?",
+          "gold": "semantic",
+          "pred": "relational"
+        },
+        {
+          "text": "How does Bank of America describe the sensitivity of net interest income to interest rates?",
+          "gold": "semantic",
+          "pred": "exact_lookup"
+        },
+        {
+          "text": "How does JPMorgan Chase describe the impact of the First Republic acquisition on its results?",
+          "gold": "semantic",
+          "pred": "relational"
+        },
+        {
+          "text": "Is JPMorgan Chase's 2024 net income consistent across its earnings release, 10-K and XBRL data?",
+          "gold": "contradiction",
+          "pred": "exact_lookup"
+        }
+      ]
+    }
+  },
+  "tfidf_logreg": {
+    "val": {
+      "accuracy": 0.9876543209876543,
+      "macro_f1": 0.988269487326091,
+      "latency_ms_per_query": 0.56,
+      "n": 162,
+      "report": {
+        "comparative": {
+          "precision": 0.9629629629629629,
+          "recall": 1.0,
+          "f1-score": 0.9811320754716981,
+          "support": 26.0
+        },
+        "contradiction": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 28.0
+        },
+        "exact_lookup": {
+          "precision": 1.0,
+          "recall": 0.9354838709677419,
+          "f1-score": 0.9666666666666667,
+          "support": 31.0
+        },
+        "relational": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 22.0
+        },
+        "semantic": {
+          "precision": 0.9642857142857143,
+          "recall": 1.0,
+          "f1-score": 0.9818181818181818,
+          "support": 27.0
+        },
+        "temporal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 28.0
+        },
+        "accuracy": 0.9876543209876543,
+        "macro avg": {
+          "precision": 0.9878747795414462,
+          "recall": 0.989247311827957,
+          "f1-score": 0.988269487326091,
+          "support": 162.0
+        },
+        "weighted avg": {
+          "precision": 0.98810340322686,
+          "recall": 0.9876543209876543,
+          "f1-score": 0.9875629107285292,
+          "support": 162.0
+        }
+      },
+      "errors": [
+        {
+          "text": "What does Bank of America's 10-K say about \"commercial real estate exposure\"?",
+          "gold": "exact_lookup",
+          "pred": "semantic"
+        },
+        {
+          "text": "PNC return on equity FY2020",
+          "gold": "exact_lookup",
+          "pred": "comparative"
+        }
+      ]
+    },
+    "eval_queries": {
+      "accuracy": 0.9508196721311475,
+      "macro_f1": 0.9620563035495716,
+      "latency_ms_per_query": 0.53,
+      "n": 61,
+      "report": {
+        "comparative": {
+          "precision": 0.9,
+          "recall": 1.0,
+          "f1-score": 0.9473684210526315,
+          "support": 9.0
+        },
+        "contradiction": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "exact_lookup": {
+          "precision": 0.9523809523809523,
+          "recall": 0.9090909090909091,
+          "f1-score": 0.9302325581395349,
+          "support": 22.0
+        },
+        "relational": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "semantic": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1-score": 0.9473684210526315,
+          "support": 10.0
+        },
+        "temporal": {
+          "precision": 0.9,
+          "recall": 1.0,
+          "f1-score": 0.9473684210526315,
+          "support": 9.0
+        },
+        "accuracy": 0.9508196721311475,
+        "macro avg": {
+          "precision": 0.9587301587301588,
+          "recall": 0.9681818181818183,
+          "f1-score": 0.9620563035495716,
+          "support": 61.0
+        },
+        "weighted avg": {
+          "precision": 0.9533177205308353,
+          "recall": 0.9508196721311475,
+          "f1-score": 0.9506792142384173,
+          "support": 61.0
+        }
+      },
+      "errors": [
+        {
+          "text": "How large were JPMorgan Chase's total deposits at year-end 2023?",
+          "gold": "exact_lookup",
+          "pred": "temporal"
+        },
+        {
+          "text": "What total net revenue did JPMorgan Chase generate in 2023?",
+          "gold": "exact_lookup",
+          "pred": "comparative"
+        },
+        {
+          "text": "What did Jamie Dimon say about cryptocurrency on the third-quarter 2025 earnings call?",
+          "gold": "semantic",
+          "pred": "exact_lookup"
+        }
+      ]
+    }
+  },
+  "distilbert_finetuned": {
+    "training": {
+      "train_seconds": 146.6,
+      "device": "cpu",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.475319874697718,
+          "val_acc": 0.9259259259259259
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.40473353451695937,
+          "val_acc": 1.0
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.0682206061379663,
+          "val_acc": 1.0
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.03492868389805843,
+          "val_acc": 1.0
+        }
+      ],
+      "n_params": 66958086
+    },
+    "val": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "latency_ms_per_query": 13.46,
+      "n": 162,
+      "report": {
+        "comparative": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 26.0
+        },
+        "contradiction": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 28.0
+        },
+        "exact_lookup": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 31.0
+        },
+        "relational": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 22.0
+        },
+        "semantic": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 27.0
+        },
+        "temporal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 28.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 162.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 162.0
+        }
+      },
+      "errors": []
+    },
+    "eval_queries": {
+      "accuracy": 0.9672131147540983,
+      "macro_f1": 0.9679738562091504,
+      "latency_ms_per_query": 12.83,
+      "n": 61,
+      "report": {
+        "comparative": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 9.0
+        },
+        "contradiction": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "exact_lookup": {
+          "precision": 0.9565217391304348,
+          "recall": 1.0,
+          "f1-score": 0.9777777777777777,
+          "support": 22.0
+        },
+        "relational": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "semantic": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1-score": 0.8888888888888888,
+          "support": 10.0
+        },
+        "temporal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 9.0
+        },
+        "accuracy": 0.9672131147540983,
+        "macro avg": {
+          "precision": 0.9742351046698872,
+          "recall": 0.9666666666666667,
+          "f1-score": 0.9679738562091504,
+          "support": 61.0
+        },
+        "weighted avg": {
+          "precision": 0.9697473667537816,
+          "recall": 0.9672131147540983,
+          "f1-score": 0.9660559305689488,
+          "support": 61.0
+        }
+      },
+      "errors": [
+        {
+          "text": "How many branches does Goldman Sachs operate in Germany?",
+          "gold": "semantic",
+          "pred": "relational"
+        },
+        {
+          "text": "What did Jamie Dimon say about cryptocurrency on the third-quarter 2025 earnings call?",
+          "gold": "semantic",
+          "pred": "exact_lookup"
+        }
+      ]
+    }
+  }
+}

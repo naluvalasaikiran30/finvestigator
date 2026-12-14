@@ -1,0 +1,13 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+.streamlit/
+
+# Data: re-created by the scripts (see data/README.md)
+data/raw/
+data/processed/
+data/pdf_manual/
+
+# Fine-tuned models: too large for GitHub, re-trained by scripts/train_intent.py and train_nli.py
+models_out/

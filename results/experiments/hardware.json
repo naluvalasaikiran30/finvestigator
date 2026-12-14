@@ -1,0 +1,5 @@
+{
+  "cuda": false,
+  "gpu": null,
+  "cpu_count": 12
+}

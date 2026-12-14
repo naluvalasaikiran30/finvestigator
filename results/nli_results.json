@@ -1,0 +1,41 @@
+{
+  "lexical_baseline": {
+    "silver": {
+      "n": 1500,
+      "accuracy": 0.4066666666666667,
+      "macro_f1": 0.3108751372502939,
+      "supported_precision": 0.7388059701492538,
+      "supported_recall": 0.19373776908023482,
+      "latency_ms_per_pair": 0.08
+    },
+    "gold": {}
+  },
+  "pretrained": {
+    "silver": {
+      "n": 1500,
+      "accuracy": 0.324,
+      "macro_f1": 0.2106139237619334,
+      "supported_precision": 1.0,
+      "supported_recall": 0.003913894324853229,
+      "latency_ms_per_pair": 87.97
+    },
+    "gold": {}
+  },
+  "training": {
+    "seconds": 223.8,
+    "device": "cpu",
+    "lora": false,
+    "n_train": 800
+  },
+  "finetuned": {
+    "silver": {
+      "n": 1500,
+      "accuracy": 0.706,
+      "macro_f1": 0.7001414197862101,
+      "supported_precision": 0.7401574803149606,
+      "supported_recall": 0.5518590998043053,
+      "latency_ms_per_pair": 57.57
+    },
+    "gold": {}
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "numeric_only": {
+    "synthetic": {
+      "n": 600,
+      "accuracy": 0.973,
+      "precision_supported": 0.977,
+      "recall_supported": 0.97,
+      "f1": 0.973,
+      "unsupported_detection_rate": 0.977,
+      "accuracy_by_case": {
+        "true": 0.97,
+        "value": 0.932,
+        "unrelated": 1.0,
+        "year": 0.974,
+        "company": 1.0
+      }
+    }
+  },
+  "lexical_baseline": {
+    "synthetic": {
+      "n": 600,
+      "accuracy": 0.758,
+      "precision_supported": 0.97,
+      "recall_supported": 0.533,
+      "f1": 0.688,
+      "unsupported_detection_rate": 0.983,
+      "accuracy_by_case": {
+        "true": 0.533,
+        "value": 0.959,
+        "unrelated": 1.0,
+        "year": 0.974,
+        "company": 1.0
+      }
+    }
+  },
+  "nli_only": {
+    "synthetic": {
+      "n": 600,
+      "accuracy": 0.558,
+      "precision_supported": 0.927,
+      "recall_supported": 0.127,
+      "f1": 0.223,
+      "unsupported_detection_rate": 0.99,
+      "accuracy_by_case": {
+        "true": 0.127,
+        "value": 0.959,
+        "unrelated": 1.0,
+        "year": 1.0,
+        "company": 1.0
+      }
+    }
+  },
+  "full_verifier": {
+    "synthetic": {
+      "n": 600,
+      "accuracy": 0.755,
+      "precision_supported": 0.981,
+      "recall_supported": 0.52,
+      "f1": 0.68,
+      "unsupported_detection_rate": 0.99,
+      "accuracy_by_case": {
+        "true": 0.52,
+        "value": 0.959,
+        "unrelated": 1.0,
+        "year": 1.0,
+        "company": 1.0
+      }
+    }
+  }
+}

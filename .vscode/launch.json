@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Smoke test", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/tests/test_smoke.py", "console": "integratedTerminal", "cwd": "${workspaceFolder}"},
+    {"name": "Download (EDGAR)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/download.py", "console": "integratedTerminal", "cwd": "${workspaceFolder}"},
+    {"name": "Ingest", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/ingest.py", "console": "integratedTerminal", "cwd": "${workspaceFolder}"},
+    {"name": "Run evaluation", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/run_eval.py", "args": ["--include-unverified"], "console": "integratedTerminal", "cwd": "${workspaceFolder}"},
+    {"name": "Streamlit app", "type": "debugpy", "request": "launch", "module": "streamlit", "args": ["run", "app/streamlit_app.py"], "console": "integratedTerminal", "cwd": "${workspaceFolder}"},
+    {"name": "Current file", "type": "debugpy", "request": "launch", "program": "${file}", "console": "integratedTerminal", "cwd": "${workspaceFolder}"}
+  ]
+}

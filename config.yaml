@@ -1,0 +1,66 @@
+# ---------------------------------------------------------------
+# FinVestigator configuration. All experiments read from here.
+# Override any value from the CLI with --set key.sub=value
+# ---------------------------------------------------------------
+seed: 42
+
+data:
+  # SEC requires a descriptive User-Agent with a contact e-mail.
+  user_agent: "FinVestigator research project naluvalasaikiran30@gmail.com"
+  tickers: [JPM, BAC, C, WFC, GS]
+  fiscal_years: [2023, 2024]        # CPU laptop: 2 years keeps ingest fast; add 2025 if time allows
+  forms: ["10-K", "8-K"]          # add "10-Q" if you have time/disk
+  raw_dir: data/raw
+  pdf_dir: data/pdf_manual        # put annual reports / Pillar 3 / climate report PDFs here
+  processed_dir: data/processed
+  request_sleep_s: 0.15           # <= 10 requests/second (SEC fair-access policy)
+
+chunking:
+  chunk_size: 200                 # words (~260 tokens) -> fits MiniLM's 256-token input limit
+  overlap: 40
+  min_chunk_words: 25
+
+dedup:
+  num_perm: 128
+  bands: 32                       # 32 bands x 4 rows -> LSH threshold ~0.42
+  shingle_size: 5
+  near_dup_threshold: 0.85        # estimated Jaccard >= this -> near-duplicate
+
+retrieval:
+  k: 10
+  rrf_k: 60
+  bm25_k1: 1.5
+  bm25_b: 0.75
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  index_type: hnsw                # flat | hnsw
+  hnsw_m: 32
+  hnsw_ef_search: 64
+  device: auto                    # auto | cuda | cpu
+
+models:
+  intent_model_dir: models_out/intent
+  intent_base: distilbert-base-uncased
+  nli_model: cross-encoder/nli-deberta-v3-small
+  nli_finetuned_dir: models_out/nli   # used automatically if it exists
+  spacy_model: en_core_web_sm
+  use_spacy: true                 # false = gazetteer/regex NER only (much faster ingest)
+
+reasoning:
+  decomposition: true
+  verifier: true
+  entail_threshold: 0.5
+  numeric_rel_tolerance: 0.01     # 1% (handles "$60.9 billion" vs 60,922 million)
+  max_retrieval_rounds: 2
+
+llm:
+  enabled: false                  # optional: narrative answer via local Ollama
+  provider: ollama
+  model: qwen2.5:1.5b-instruct     # CPU-friendly; experiment compares 0.5b vs 1.5b
+  url: http://localhost:11434/api/generate
+  max_context_chunks: 6
+  timeout_s: 120
+
+paths:
+  db: data/processed/finvest.sqlite
+  index_dir: data/processed/index
+  results_dir: results
