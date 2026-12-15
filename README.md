@@ -132,7 +132,7 @@ flowchart TB
 
     subgraph OUT["Output"]
         direction LR
-        L["LLM narrative<br/>Qwen 2.5 0.5B / 1.5B via Ollama<br/>off by default, rephrases only"] -.-> DASH["<b>Streamlit dashboard</b><br/>answer, reasoning, evidence,<br/>sources, self-check"]
+        L["<b>LLM narrative</b><br/>Qwen 2.5 0.5B / 1.5B via Ollama<br/>off by default, rephrases only"] -.-> DASH["<b>Streamlit dashboard</b><br/>answer, reasoning, evidence,<br/>sources, self-check"]
     end
 
     SRC --> ING
@@ -175,7 +175,6 @@ All code is in Python scripts and modules; the project uses no notebooks.
 - **Raw and processed data** (`data/raw/`, `data/processed/`): several hundred MB. Re-create them with steps 1–3b above; see `data/README.md`.
 - **The three manually added PDFs** (`data/pdf_manual/`): published by the banks; their links are in `report/DATASHEET.md`.
 - **Fine-tuned models** (`models_out/`): larger than GitHub's 100 MB file limit. Re-train with steps 5 and 6 (about 2.5 min and 20–40 min on a CPU).
-- **`config.yaml` e-mail**: replaced by a placeholder; put your own e-mail in `data.user_agent` before step 1.
 
 ## Reproducibility
 - `seed: 42` in `config.yaml`; all scripts call `set_seed`.
